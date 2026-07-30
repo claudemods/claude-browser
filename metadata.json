@@ -1,0 +1,6 @@
+{
+  "name": "claude browser",
+  "description": "Fast and private Android browser featuring Startpage search, tab management, bookmarks, downloads, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
