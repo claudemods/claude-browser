@@ -3,9 +3,13 @@
 
 # claude browser
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5693b2ab-6415-47e2-91d4-f7b6e03d587b" /> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c4645756-1488-4690-b65a-d959de8462a3" /> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d2534e7-660e-4e94-8d55-2031b54eea69" />
-
-
+<table>
+  <tr>
+    <td><img height="400" alt="image" src="https://github.com/user-attachments/assets/5693b2ab-6415-47e2-91d4-f7b6e03d587b" /></td>
+    <td><img height="400" alt="image" src="https://github.com/user-attachments/assets/c4645756-1488-4690-b65a-d959de8462a3" /></td>
+    <td><img height="400" alt="image" src="https://github.com/user-attachments/assets/1d2534e7-660e-4e94-8d55-2031b54eea69" /></td>
+  </tr>
+</table>
 
 
 **claude browser** is a fast, modern, and feature-packed Android web browser application built with **Kotlin**, **Jetpack Compose**, and **Material Design 3**.
